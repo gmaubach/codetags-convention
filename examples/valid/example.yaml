@@ -1,0 +1,5 @@
+# [QUESTION] !AB12CD@2026-12-03-1440 $ Is 30 s enough for the slow mirror?
+timeout: 30
+mirrors:
+  # [TODO] !AB12CD@2026-12-03-1441 {RELEASE=2.1.0} $ Add the EU mirror
+  - https://mirror.example.org
