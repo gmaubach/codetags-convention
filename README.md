@@ -1,5 +1,7 @@
 # Codetags Convention
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24921787.svg)](https://doi.org/10.5281/zenodo.24921787)
+
 A convention for codetags (`TODO`, `FIXME`, `CONTINUE` ...) that
 
 * can be parsed line by line like structured log lines,

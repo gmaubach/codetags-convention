@@ -11,6 +11,8 @@ and the convention follows [Semantic Versioning](https://semver.org/).
 
 * Commit message convention (types, scopes, AI assistance) in
   `CONTRIBUTING.md`
+* DOI badge in `README.md` (Zenodo concept DOI, resolves to the latest
+  version)
 
 ## [1.0.0] - 2026-12-07
 
