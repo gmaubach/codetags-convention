@@ -7,6 +7,11 @@ and the convention follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+* Commit message convention (types, scopes, AI assistance) in
+  `CONTRIBUTING.md`
+
 ## [1.0.0] - 2026-12-07
 
 First public version.
