@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use the Codetags Convention, please cite it using these metadata."
+title: "Codetags Convention"
+type: software
+authors:
+  - family-names: Maubach
+    given-names: Georg
+    orcid: "https://orcid.org/0009-0006-6364-9917"
+abstract: >-
+  A convention for codetags (TODO, FIXME, CONTINUE ...) that are parseable
+  like structured log lines, never collide with the host language, and
+  provoke an error when they slip out of a comment. Based on PEP 350.
+keywords:
+  - codetags
+  - PEP 350
+  - TODO
+  - FIXME
+  - coding conventions
+  - style guide
+  - developer tools
+license: CC-BY-4.0
+version: 1.0.0
+date-released: "2026-12-07"
+repository-code: "https://github.com/gmaubach/codetags-convention"

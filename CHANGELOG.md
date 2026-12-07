@@ -5,7 +5,9 @@ All notable changes to the Codetags Convention are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the convention follows [Semantic Versioning](https://semver.org/).
 
-## [1.0.0] - 2026-12-06
+## [Unreleased]
+
+## [1.0.0] - 2026-12-07
 
 First public version.
 
@@ -19,5 +21,7 @@ First public version.
   JavaScript and more
 * Tested behaviour when a codetag is placed outside a comment
 * Examples of valid and invalid codetags
+* `CITATION.cff` with citation metadata for GitHub and Zenodo
 
+[Unreleased]: https://github.com/gmaubach/codetags-convention/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/gmaubach/codetags-convention/releases/tag/v1.0.0
